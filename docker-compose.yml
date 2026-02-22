@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+
+  mein-uibungsprojekt:
+
+    # Hier wird dein frisch hochgeladenes Image verwendet
+
+    image: yma153343/webseite:v2 
+
+    ports:
+
+      - "8080:80"
+
+    restart: always
