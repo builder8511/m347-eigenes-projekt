@@ -1,15 +1,8 @@
 version: '3.8'
-
 services:
-
-  mein-uibungsprojekt:
-
-    # Hier wird dein frisch hochgeladenes Image verwendet
-
-    image: yma153343/webseite:v2 
-
+  webseite:
+    # HIER MUSS DEIN DOCKER HUB NAME STEHEN
+    image: yma153343/meine-webseite:v1 
     ports:
-
       - "8080:80"
-
     restart: always
